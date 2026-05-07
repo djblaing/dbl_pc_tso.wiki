@@ -27,4 +27,10 @@ mode = "custom_regions"
 regions = [["CO2_feature", 4.22, 4.27], ["CO2_shoulder", 4.05, 4.15]]
 ```
 
+**System Parameters**:
+```toml
+P_published = 0.4 # days , or can be 'none'
+t0_published = 59045.48 # MJD TDB in this case, or whatever time units the input array is in or 'none'
+```
+
 See `examples/` for more example configurations.
