@@ -14,6 +14,7 @@ This package is designed to analyze phase curve observations. Currently, it find
 - [Wavelength Modes](Wavelength-Modes.md)
 - [Fourier Models](Fourier-Models.md)
 - [Outputs](Outputs.md)
+- [Testing the Code](Tests.md)
 
 
 ## Purpose
