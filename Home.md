@@ -13,7 +13,6 @@ This package is designed to analyze phase curve observations. Currently, it find
 - [Input Formats](Input-Formats.md)
 - [Wavelength Modes](Wavelength-Modes.md)
 - [Fourier Models](Fourier-Models.md)
-- [Custom Theme](Custome-Theme.md)
 - [Outputs](Outputs.md)
 
 
