@@ -1,0 +1,56 @@
+
+This example uses a synthetic single sine wave with a no initial guess for the period.
+
+### Test directory
+```
+/tests/single_sine_wave
+```
+
+---
+
+### Configuration file
+
+Use the multi-mode configuration file for the most comprehensive functionality test:
+
+```
+single_sine_wave_config_multi_modes.toml
+```
+
+---
+
+### Configuration details
+
+Inside the `.toml` file:
+
+- Uses an HDF5 file with synthetic data  
+- Published period and ephemeris set to `"none"`  
+- Includes:
+  - Broadband phase curve  
+  - 2 spectroscopic bins  
+  - A molecular feature  
+- Requires sufficiently large `n_trials` to ensure reliable optimization of initial parameters  
+
+---
+
+### Run command
+
+From the package root directory, run:
+
+```bash
+python main.py /YOUR-PATH/DBL_PC_TSO_package/tests/single_sine_wave/single_sine_wave_config_multi_modes.toml
+```
+
+---
+
+### Expected results and interpretation
+
+- Output figures and CSV table show that:
+  - Models A, C, and F are not able to run 
+  - This is expected because no published period is provided (`P_published = none`), so fixed-period models are not appropriate  
+
+- Model B performs best for the broadband light curve  
+  - Even with a small number of trials (e.g. `n_trials = 50`), it gives reasonable results  
+
+- However, noise impacts the smaller wavelength bins more strongly  
+  - Increasing `n_trials` improves robustness by better optimizing initial conditions, but sometimes the BIC is minimized for higher-order models, which are fitting noise (since we know the original simulated signal is a single sinusoid).
+  - This is something to be aware of with data analysis - the BIC parameter isn't a perfect way to determine the best phase curve model, especially at low SNR
