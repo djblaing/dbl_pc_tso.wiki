@@ -1,5 +1,10 @@
 # DBL PC TSO Wiki
 
+
+This package is designed to analyze phase curve observations. Currently, it finds the best-fitting phase curve models designed to detect the rotational modulation of tidally locked atmospheres with strong day-night temperature gradients. 
+
+
+
 ## Pages
 
 - [Input Formats](Input-Formats.md)
