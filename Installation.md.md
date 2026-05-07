@@ -3,7 +3,7 @@
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/you/dbl_pc_tso.git
+git clone https://github.com/djblaing/dbl_pc_tso.git
 cd dbl_pc_tso
 ```
 
