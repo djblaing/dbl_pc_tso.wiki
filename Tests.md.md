@@ -36,7 +36,7 @@ Inside the `.toml` file:
 - Published period set to 1.1 (close to the true period, but not exact) and ephemeris set to `"none"`  
 - Includes:
   - Broadband phase curve fit only
-- Requires sufficiently large `n_trials` to ensure reliable optimization of initial parameters (`n_trials > 500ish)  
+- Requires sufficiently large `n_trials` to ensure reliable optimization of initial parameters (`n_trials > 2000ish)  
 
 ---
 
@@ -52,14 +52,15 @@ python sample_run.py 1
 
 ### Expected results and interpretation
 
-- The 'true' best model to reproduce the simulated signal would be model B, a first order Fourier series with the period fit as a free parameter. The code finds that this model is preferred, but you need to use a sufficient number of `n_trials` (>1000ish)
+- The 'true' best model to reproduce the simulated signal would be model B, a first order Fourier series with the period fit as a free parameter. The code finds that this model is preferred, but you need to use a sufficient number of `n_trials` (>2000ish)
+- NOTE: sometimes model B doesn't produce *the lowest* BIC, but it is very close to the minimum. In this case, when the two models produce essentially equivalent BIC, it is best practice to adopt the model with the least complexity.
 
 
 --- 
 ---
 
 
-## 2. Simple sine wave test (command line run)
+## 2. [Simple sine wave test (command line run)](Tes
 
 This example uses a synthetic single sine wave with a good initial guess for the period.
 
