@@ -9,7 +9,7 @@ This package is designed to analyze phase curve observations. Currently, it find
 
 - [Installation](Installation.md)
 - [Quick Start](Quick-Start.md)
-- [Config](Config.md
+- [Config](Config.md)
 - [Input Formats](Input-Formats.md)
 - [Wavelength Modes](Wavelength-Modes.md)
 - [Fourier Models](Fourier-Models.md)
