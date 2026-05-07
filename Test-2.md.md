@@ -1,5 +1,5 @@
 
-This example uses a synthetic single sine wave with a no initial guess for the period.
+This example uses a synthetic single sine wave with no initial guess for the period. The amplitude is 100, the period is 1 day, the time coverage is around 2 days, and there is random gaussian noise at 5% of the modulation amplitude.
 
 ### Test directory
 ```
@@ -10,7 +10,7 @@ This example uses a synthetic single sine wave with a no initial guess for the p
 
 ### Configuration file
 
-Use the multi-mode configuration file for the most comprehensive functionality test:
+Use the multi-mode configuration file for this comprehensive functionality test:
 
 ```
 single_sine_wave_config_multi_modes.toml
@@ -20,7 +20,7 @@ single_sine_wave_config_multi_modes.toml
 
 ### Configuration details
 
-Inside the `.toml` file:
+Inside the `.toml` config file:
 
 - Uses an HDF5 file with synthetic data  
 - Published period and ephemeris set to `"none"`  
@@ -28,7 +28,7 @@ Inside the `.toml` file:
   - Broadband phase curve  
   - 2 spectroscopic bins  
   - A molecular feature  
-- Requires sufficiently large `n_trials` to ensure reliable optimization of initial parameters  
+- Requires sufficiently large `n_trials` to ensure reliable optimization of initial parameters (>2000ish)
 
 ---
 
