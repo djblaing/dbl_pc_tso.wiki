@@ -4,7 +4,7 @@ The analysis accepts tabular input files in addition to H5 files.
 
 ## Supported columns
 
-Long-form spectroscopic input:
+Input Time-Series Spectra:
 
 - `time`
 - `wavelength`
