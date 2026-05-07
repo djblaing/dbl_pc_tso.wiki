@@ -33,4 +33,9 @@ P_published = 0.4 # days , or can be 'none'
 t0_published = 59045.48 # MJD TDB in this case, or whatever time units the input array is in or 'none'
 ```
 
+**Optimizing Initial Parameter Guesses**:
+```toml
+n_trials = 500 # increase this to do more tests to find the optimia
+```
+
 See `examples/` for more example configurations.
