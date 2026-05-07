@@ -4,7 +4,10 @@
 
 - [Input Formats](Input-Formats.md)
 - [Wavelength Modes](Wavelength-Modes.md)
+- [Fourier Models](Fourier-Models.md)
+- [Custom Theme](Custome-Theme.md)
 - [Outputs](Outputs.md)
+
 
 ## Purpose
 
