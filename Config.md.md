@@ -24,11 +24,7 @@ wave_max = 5.0
 ```toml
 [wavelength_binning]
 mode = "custom_regions"
-regions = [
-    ["CO2_feature", 4.50, 4.60],
-    ["CO2_shoulder", 4.60, 4.75],
-    ["continuum_ref", 4.75, 4.90],
-]
+regions = [["CO2_feature", 4.22, 4.27], ["CO2_shoulder", 4.05, 4.15]]
 ```
 
 See `examples/` for more example configurations.
