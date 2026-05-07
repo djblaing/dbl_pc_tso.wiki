@@ -1,8 +1,12 @@
 # Testing the Code
 
+
+This is required as a part of the final project requirements for our class, and these tests are also example implementations of the pipeline
+
+---
 ---
 
-## 1. Simple sine wave test (command line run)
+## 2. Simple sine wave test (command line run)
 
 This example uses a synthetic single sine wave with a good initial guess for the period.
 
