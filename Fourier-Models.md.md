@@ -4,9 +4,9 @@
 
 ## 1. First order Fourier series fit
 
-### A) Fixed period P_roestel
+### A) Fixed period P_published
 
-f(t) = a₀ + a₁ cos(2πt / P_roestel) + b₁ sin(2πt / P_roestel)
+f(t) = a₀ + a₁ cos(2πt / P_published) + b₁ sin(2πt / P_published)
 
 ### B) Fit for P as a free parameter
 
@@ -16,10 +16,10 @@ f(t) = a₀ + a₁ cos(2πt / P) + b₁ sin(2πt / P)
 
 ## 2. Second order Fourier series fit
 
-### C) Fixed period P_roestel
+### C) Fixed period P_published
 
-f(t) = a₀ + a₁ cos(2πt / P_roestel) + b₁ sin(2πt / P_roestel)
-     + a₂ cos(4πt / P_roestel) + b₂ sin(4πt / P_roestel)
+f(t) = a₀ + a₁ cos(2πt / P_published) + b₁ sin(2πt / P_published)
+     + a₂ cos(4πt / P_published) + b₂ sin(4πt / P_published)
 
 ### D) Fit for P as a free parameter
 
@@ -37,11 +37,11 @@ f(t) = a₀ + a₁ cos(2πt / P₁) + b₁ sin(2πt / P₁)
 
 (skip n=3 due to symmetry of light curve)
 
-### F) Fixed period P_roestel
+### F) Fixed period P_published
 
-f(t) = a₀ + a₁ cos(2πt / P_roestel) + b₁ sin(2πt / P_roestel)
-     + a₂ cos(4πt / P_roestel) + b₂ sin(4πt / P_roestel)
-     + a₄ cos(8πt / P_roestel) + b₄ sin(8πt / P_roestel)
+f(t) = a₀ + a₁ cos(2πt / P_published) + b₁ sin(2πt / P_published)
+     + a₂ cos(4πt / P_published) + b₂ sin(4πt / P_published)
+     + a₄ cos(8πt / P_published) + b₄ sin(8πt / P_published)
 
 ### G) Fit for P as a free parameter
 
