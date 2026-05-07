@@ -19,5 +19,5 @@ Broadband input:
 
 ## Example CSV
 
-The bundled example file is examples/example_input.csv 
+The bundled example file is examples/example_input.h5
 It contains a synthetic long-form light curve with wavelengths from 0.5 to 10.0 microns in 0.1 micron steps.
