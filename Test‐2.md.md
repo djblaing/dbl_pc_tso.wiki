@@ -37,7 +37,7 @@ Inside the `.toml` config file:
 From the package root directory, run:
 
 ```bash
-python main.py /YOUR-PATH/DBL_PC_TSO_package/tests/single_sine_wave/single_sine_wave_config_multi_modes.toml
+python main.py /YOUR-PATH/DBL_PC_TSO_package/tests/single_sine_wave/single_sine_wave_config_multi_modes.toml 
 ```
 
 ---
