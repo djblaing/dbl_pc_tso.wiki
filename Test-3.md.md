@@ -1,5 +1,5 @@
 
-This example uses a synthetic single sine wave with no initial guess for the period. The amplitude is 100, the period is 1 day, the time coverage is around 2 days, and there is random gaussian noise at 5% of the modulation amplitude.
+This example uses real JWST data, and it is set up to do multi-mode processing similar to [Test 2](Test-2.md)
 
 ### Test directory
 ```
