@@ -48,9 +48,12 @@ python main.py /YOUR-PATH/DBL_PC_TSO_package/tests/single_sine_wave/single_sine_
   - Models A, C, and F are not able to run 
   - This is expected because no published period is provided (`P_published = none`), so fixed-period models are not appropriate  
 
-- Model B performs best for the broadband light curve  
-  - Even with a small number of trials (e.g. `n_trials = 50`), it gives reasonable results  
+- Model B performs best for all bins including broadband (as expected)
+  - for some bins, the BIC is negative, which is alright
 
-- However, noise impacts the smaller wavelength bins more strongly  
-  - Increasing `n_trials` improves robustness by better optimizing initial conditions, but sometimes the BIC is minimized for higher-order models, which are fitting noise (since we know the original simulated signal is a single sinusoid).
-  - This is something to be aware of with data analysis - the BIC parameter isn't a perfect way to determine the best phase curve model, especially at low SNR
+- The heatmap shows the BIC for all bins for all models
+<img width="360" height="132" alt="image" src="https://github.com/user-attachments/assets/9278aaae-ba96-4768-b81f-52929129e385" />
+
+- Example 9-panel plot for the broadband phase curve
+<img width="540" height="300" alt="image" src="https://github.com/user-attachments/assets/43ccd9d1-de41-4703-814c-7204aa4cc509" />
+
