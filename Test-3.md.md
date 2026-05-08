@@ -46,4 +46,4 @@ python main.py /YOUR-PATH/DBL_PC_TSO_package/tests/ZTF0038/ZTF0038_config_multi_
 
 - Output figures and CSV table show that:
   - At shorter wavelengths, simpler models are preferred, and amplitudes are tiny (because the brown dwarf doesn't emit strongly in the shorter wavelengths)
-- For wavelengths where the brown dwarf signal is strong, typically model C is the preferred model, which is the expected phase curve model for white dwarf-brown dwarf binaries (as being found for at least 3 of the 5 binaries in JWST program #43967
+- For wavelengths where the brown dwarf signal is strong, typically model C is the preferred model, which is the expected phase curve model for white dwarf-brown dwarf binaries (as being found for at least 3 of the 5 binaries in JWST program #4967
