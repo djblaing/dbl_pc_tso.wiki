@@ -52,7 +52,7 @@ python main.py /YOUR-PATH/DBL_PC_TSO_package/tests/single_sine_wave/single_sine_
   - for some bins, the BIC is negative, which is alright
 
 - The heatmap shows the BIC for all bins for all models
-<img width="360" height="132" alt="image" src="https://github.com/user-attachments/assets/9278aaae-ba96-4768-b81f-52929129e385" />
+<img width="620" height="264" alt="image" src="https://github.com/user-attachments/assets/9278aaae-ba96-4768-b81f-52929129e385" />
 
 - Example 9-panel plot for the broadband phase curve
 <img width="540" height="300" alt="image" src="https://github.com/user-attachments/assets/43ccd9d1-de41-4703-814c-7204aa4cc509" />
